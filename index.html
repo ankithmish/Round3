@@ -1,0 +1,433 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Google HM Round - Smart Prep Engine&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--g-blue: #4285F4;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--g-red: #EA4335;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--g-yellow: #FBBC05;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--g-green: #34A853;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--bg-dark: #1a1a1a;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--card-dark: #2d2d2d;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--text-main: #e3e3e3;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--text-muted: #aaaaaa;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--border-color: #444444;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--bg-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--text-main);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>header {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 900px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: -1px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo span:nth-child(1) { color: var(--g-blue); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo span:nth-child(2) { color: var(--g-red); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo span:nth-child(3) { color: var(--g-yellow); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo span:nth-child(4) { color: var(--g-blue); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo span:nth-child(5) { color: var(--g-green); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.logo span:nth-child(6) { color: var(--g-red); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.subtitle {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--text-muted);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.search-container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 750px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#search-bar {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 16px 24px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid var(--border-color);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--card-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--text-main);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>outline: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 6px rgba(0,0,0,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#search-bar:focus {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: var(--g-blue);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 12px rgba(66, 133, 244, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.quick-tags {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tag {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #3d3d3d;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 6px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid transparent;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.tag:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: var(--g-blue);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #4d4d4d;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.main-layout {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 900px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--card-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid var(--border-color);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: transform 0.2s, box-shadow 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 6px 16px rgba(0,0,0,0.4);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-type {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 3px 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.type-fix { background-color: rgba(234, 67, 53, 0.2); color: #ff8b80; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.type-rrk { background-color: rgba(66, 133, 244, 0.2); color: #8ab4f8; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.type-gca { background-color: rgba(251, 188, 5, 0.2); color: #fde293; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.type-gl { background-color: rgba(52, 168, 83, 0.2); color: #81c995; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.type-probe { background-color: rgba(156, 39, 176, 0.2); color: #e1bee7; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-title {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.3rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-content {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--text-main);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>white-space: pre-line;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.highlight-match {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: rgba(251, 188, 5, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 2px solid var(--g-yellow);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0 2px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.no-results {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 40px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--text-muted);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="logo"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span&gt;G&lt;/span&gt;&lt;span&gt;o&lt;/span&gt;&lt;span&gt;o&lt;/span&gt;&lt;span&gt;g&lt;/span&gt;&lt;span&gt;l&lt;/span&gt;&lt;span&gt;e&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="subtitle"&gt;Hiring Manager Master Preparation Engine&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="search-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;input type="text" id="search-bar" placeholder="Type keywords (e.g., portfolio, ambiguity, metrics, unengaged, rapport)..." autofocus&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="quick-tags"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="tag" onclick="setSearch('CRITICAL FIXES')"&gt;Critical Shifts&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="tag" onclick="setSearch('120 SMB accounts')"&gt;Portfolio Management&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="tag" onclick="setSearch('unengaged')"&gt;Unengaged Book&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="tag" onclick="setSearch('rapport')"&gt;Rapport Framework&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="tag" onclick="setSearch('ambiguity')"&gt;Ambiguity / Playbook&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="tag" onclick="setSearch('authority')"&gt;Influence Rules&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="tag" onclick="setSearch('probes')"&gt;Follow-up Probes&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main class="main-layout" id="results-container"&gt;&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const dataset = [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 1,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "fix",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "CRITICAL FIXES",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Phrases to Delete &amp; Structural Shift Metrics",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `🚨 STOP SAYING THESE EXACT PHRASES (Interviewers share notes):\n- ❌ "I am a curious person who thrives in ambiguity"\n- ❌ "intellectual curiosity" as a stated label\n- ❌ "village of stakeholders" / "bureaucratic structure" / "multi-layer"\n- ❌ "I don't know how to answer that"\n- ❌ "We are friends / we go watch movies"\n\nTHE BIG SHIFT FOR ROUND 3:\nIn G&amp;L, spend 80% of your response time on HOW you managed the PEOPLE — and only 20% on the commercial metrics. The hiring manager wants to see how you think, how you collaborate, and how you lead natively without structural authority.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 2,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "fix",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "Language Dictionary",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "SMB Scaling Linguistic Dictionary",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `Use this structural vocabulary shift to show alignment with fast-paced velocity metrics:\n\n• Instead of "Village of stakeholders" ➔ Say: "The business owner" or "I spoke directly to the decision-maker"\n• Instead of "Multi-channel decision process" ➔ Say: "I kept it simple and direct"\n• Instead of "Bureaucratic structure" ➔ Say: "I cut through operational complexity"\n• Instead of "Long sales cycle" ➔ Say: "I moved with velocity — SMBs don't have time to wait"\n• Instead of "I am intellectually curious" ➔ Say: "I kept pulling the metric thread until I uncovered the bottleneck"`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 3,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "rrk",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "RRK Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Walk me through your background and why you're here.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `I've spent five years in B2B sales — HighRadius and Whatfix — building clear commercial discipline: account prioritisation, portfolio optimization, and true consultative sales. At HighRadius, I managed enterprise partnerships and earned President's Club twice. At Whatfix, I moved into direct outbound execution — building my pipeline from the ground up, running 100+ calls a week, and scaling a brand new vertical that evolved into a company-wide strategic priority.\n\nWhat translates directly to this Account Strategist role: at the account level, my core execution framework remains identical — understand the owner's operational business goal down to the numbers before making recommendations, diagnose exactly what technical or strategic block is hurting performance, and construct an actionable business case backed by clean performance data. The scale and speed are high-velocity, but the core discipline is identical.\n\nI'm here because over the past year through my MSc, I have built explicit, localized knowledge of the Irish SMB ecosystem working on market-entry frameworks for local setups like WrxFlo, SOS Cookies, and FoodBridge. I saw a massive strategic gap: small businesses here are the foundational backbone of the economy, but they are making decisions on crucial ad budgets without someone sitting in their corner who truly breaks down the channel dynamics. That is exactly the partner I intend to be.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 4,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "rrk",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "RRK Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "How would you manage a portfolio of 120 SMB accounts?",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `I will not treat 120 unique accounts as equal tasks. My first move is establishing a strict portfolio audit before executing single phone calls. I deploy a 2-week rigorous data lookback analyzing: spend trajectory, CPA trendlines, conversion tracking health flags via GA4, and last meaningful interaction dates. This builds a real operational map.\n\nThen, I segment aggressively using a Tier System:\n- High-Potential Accounts: Position active recommendations paired with data-backed business cases to scale spend.\n- Stable Accounts: Maintain a clean monthly rhythm, delivering one proactive structural optimization value-add per cycle.\n- At-Risk Accounts: Counterintuitively, I start my execution model here. Churn prevention and technical system reclamation within week one generates massive value containment.\n\nThe SMB-specific reality is that you are speaking directly to business owners, not an enterprise procurement committee. The consultation workflow must be direct, crisp, and high-velocity. A local restaurant owner does not have 45 minutes for generic discovery. I step into the conversation knowing their exact numbers, presenting a pre-diagnosed path, and lowering the friction to help them execute instantly.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 5,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "rrk",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "RRK Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "What would you do in your first 30/60/90 days?",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `• Days 1-14 (Diagnostic Phase): Zero uncalibrated client calls. Strict data audit. I parse every account to isolate trends: Is CPA slipping? Is conversion tracking misfiring inside GA4? Is Smart Bidding stuck in extended learning phases? Is their Google Business Profile claimed and optimized? I build the diagnostic map before trying to navigate.\n\n• Days 15-30 (Risk Containment): Proactive intervention targeting at-risk, declining, or technically broken setups. I isolate and rectify conversion tracking issues first — because optimization models fail if measurement signals are corrupted. Securing quick, zero-cost wins constructs real trust.\n\n• Days 30-60 (Growth Velocity): Initiate growth consultations with your high-potential tier. Armed with clean baseline metrics, I pinpoint exactly where impression share is lost purely due to budget constraints, presenting concrete scaling proof. I show clients utilizing Search-only campaigns exactly how moving into Performance Max or Local Services Ads unlocks untapped volume.\n\n• Days 60-90 (Operational Continuity): Initiate the first Quarterly Business Review cycle. For every account optimization path, I track a clear trajectory: here is what was modified, here is the performance result, here is the next phase. Simultaneously, I surface three key macro accounts to my leadership team: one accelerating past milestones, one displaying structural industry headwinds, and one requiring deep technical specialist alignment.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 6,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "rrk",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "RRK Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "15% of your portfolio is unengaged — no contact in 60+ days. What do you do?",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `I completely eliminate analysis paralysis. In a high-velocity SMB portfolio, speed is a critical defense metric; unengaged accounts are constant churn risks.\n\n• Step 1 (Tri-Bucket Segmentation): On day one, I split the 15% into three fast action points:\n<span class="Apple-converted-space">  </span>- Bucket A: Accounts possessing a clear commercial re-engagement trigger (upcoming micro-seasonal peaks, competitive compression visible via Auction Insights, or underutilized automated tools).\n<span class="Apple-converted-space">  </span>- Bucket B: Accounts dormant without clear indicators, requiring swift, diagnostic health checks.\n<span class="Apple-converted-space">  </span>- Bucket C: Accounts with structural budget drops or pivots in their foundational model.\n\n• Step 2 (Trigger Outreach): For Bucket A, I lead immediately with cold data, never a generic 'just checking in' call. The opening value statement is: 'I analyzed your account data over the last 6 weeks and noticed your impression share contracted by 30% due to aggressive competitive entry in your auction space. I have mapped out an optimization fix to reclaim that visibility.'\n\n• Step 3 (Cross-Functional Leverage): For Buckets B &amp; C, I leverage multi-channel outreach (phone, strategic email cadences). If an account is structurally valuable but completely unresponsive, I do not isolate myself. I draft an optimized executive outreach template for my manager to deploy top-down, utilizing Google's broader relationship muscle to re-engage the decision-maker.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 7,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "rrk",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "RRK Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Tell me about a time you had to build rapport quickly with a business owner.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `At Whatfix, managing the strategic Icertis partnership meant driving engagement with founder-led companies and mid-market growth executives. The core dynamic required an immediate departure from bureaucratic enterprise sales behaviors toward absolute business directness.\n\nThe foundational execution lesson: Business owners do not tolerate being pitched to; they demand to be completely understood. The fastest way to secure real trust with an owner is to prove you have deeply analyzed their explicit business reality before the call occurs.\n\nIn the Google Ads ecosystem, this means mapping their unit economics before discussing feature adoption. If I consult with a local solicitor in Dublin, I don't lead with generic ad spend concepts. I anchor to the core reality: I identify what a new client contract is worth to their practice (e.g., €800), match that against their actual CPA target (€60), and pivot the entire strategic discussion to: 'How many new client acquisitions can your operational capacity handle this month?' That changes the dynamic from a cost conversation to a core business scale conversation.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 8,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "rrk",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "RRK Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "How do you explain Google Ads performance to an SMB owner who doesn't understand digital advertising?",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `I strip out every single piece of technical ad jargon. I anchor the narrative entirely to the business outcomes they calculate every single day, not the ad network mechanics.\n\nIf I am consulting with an emergency plumber based in Cork, I bypass deep explanations of target impression share or Quality Score. The baseline consultation narrative is this: 'Every time a local resident searches "emergency plumber Cork" on a mobile device, your business either captures that phone call or it goes directly to a competitor. Right now, you are losing out on X% of those immediate booking calls because your budget drops offline by 2 PM. Here is the exact revenue loss that calculation represents.'\n\nWhen introducing modern product transformations like shifting to Local Services Ads (LSA), I translate the technical shift into clear real-world value: 'Instead of paying for clicks that may just bounce from your site, this model changes the metric: you only pay when an active customer clicks to call your phone directly. Furthermore, Google backs your service with a verification badge. For a local trades business, that instant trust signal converts faster than any ad text copy.' I keep the technical mechanics in my back pocket, leading entirely with: Is it driving margin? What is the cost? What is the next execution step?`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 9,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "gca",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "GCA Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "You're given a portfolio and told 20% of accounts are underperforming. Walk me through your approach.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `I never deploy a solution path until I ruthlessly isolate the precise contextual definition of 'underperforming'. I need to map the exact metric decay: Is conversion volume falling? Is actual acquisition cost spike violating margins? Or is it a case of budget underutilization?\n\nOnce the specific diagnostic trend is isolated, I run every underperforming account through a four-stage optimization funnel:\n1. Measurement Fidelity: Is tracking firing seamlessly? Broken GA4 configuration is the number one silent performance killer. If signals show zero conversions, Google's automated bidding models begin optimizing toward zero value.\n2. Structural Architecture: Are match types drifting too broad? Are negative keyword rings updated? Is the account segmented cleanly by intent or product line?\n3. Bidding Thresholds: Is Smart Bidding choked by unrealistic targets? If a target CPA is artificially suppressed below historical realities, the bidding engine gets stuck in continuous learning loops.\n4. Post-Click Experience: Is the landing page friction destroying the traffic value we capture?\n\nMy sequence of actions remains absolute: you must anchor the technical foundation first, optimize campaign structure second, calibrate bidding parameters third, and refine creative assets fourth. You cannot fix bidding on a broken tracking foundation.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 10,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "gca",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "GCA Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "How do you use data to make decisions about your portfolio?",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `Data dictates my entire consulting schedule, but I maintain a strict division between trailing operational metrics and leading strategic indicators.\n\nAt the explicit account level, I monitor four data streams weekly:\n- Rolling 3-Week CPA Variances: Against historical baselines to catch early performance drops.\n- Impression Share Lost (Budget vs. Rank): To isolate whether the fix requires budget reallocation or creative/structural optimization.\n- Landing Page Conversion Rates.\n- Auction Insights: To actively map out competitive entrants or aggressive bidding changes by rivals.\n\nAt the portfolio level, I manage my book via a dynamic health score built on three clean data points: performance trajectory, interaction recency, and technical infrastructure health.\n\nAn explicit operational example: At HighRadius, when handed a completely unprioritized baseline of 1,000 partner accounts, I bypassed slow manual parsing. I engineered an explicit four-dimensional data scoring framework evaluating: account scale, existing partner revenue footprint, digital transformation footprint as a proxy for product appetite, and intent data streams. I calibrated the scoring engine against a control group of 50 known accounts. Once verified, I ran it across the portfolio, isolating the top 120 highest-velocity targets. This clear data prioritization unlocked over $10M in active pipeline.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 11,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "gca",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "GCA Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "How would you handle an SMB client who is convinced Google Ads isn't working?",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `I never defend the platform before I diagnose the operational data. 'Google Ads isn't working' is simply an umbrella symptom for an underlying structural root cause. It can only be one of four blockers: broken tracking masking real success, completely irrelevant search query matching, a highly high-friction landing page, or fundamentally misaligned expectations.\n\nMy immediate diagnostic entry point is: 'Walk me through exactly what you are tracking on your end. What does a successful customer acquisition look like for your business operations, and what numbers are you seeing?' This isolates the true breakdown point.\n\nI put the raw data on the screen. If tracking is fractured, I don't debate performance; I visually demonstrate the blind spot where data is failing to register. If the account is genuinely underperforming due to poor optimization, I own it transparently, pinpoint the exact structural cause, implement the fix, and strictly manage expectations around the platform's machine learning cycles. I explicitly educate the business owner that Smart Bidding requires 1 to 2 weeks to stabilize post-modification so they don't panic and pull budget prematurely.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 12,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "gca",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "GCA Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "A competitor to Google Ads approaches one of your clients with a lower-cost offer. How do you respond?",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `I never react with defensiveness or downplay the competitor. I walk directly into the core economics and ask to analyze the data.\n\nI firmly remind the business owner that a lower cost-per-click (CPC) does not equal a lower cost-per-business-outcome. If a alternative platform highlights 50% cheaper clicks but yields only 20% of the conversion rate captured by intent-based Google Search traffic, the actual Cost Per Acquisition (CPA) is significantly worse.\n\nI propose a scientifically clean, 8-week performance pilot comparing identical conversion actions and volume thresholds.\n\nSimultaneously, I visually break down the hidden infrastructure 'switching costs'. Google's Smart Bidding models have spent months accumulating explicit historical conversion data tailored to their customer profile. Moving away means destroying that optimization equity and starting a new platform's machine learning data engine back at absolute zero. I show them that intent-driven search captures high-value users at the exact millisecond of purchase decision, keeping their ad budget tied directly to immediate demand conversion.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 13,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "gl",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "G&amp;L Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "How do you influence people who aren't your direct reports?",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `I rely on a reliable three-stage framework built entirely on professional alignment, not personal favors:\n\n1. Shared Objective Data: People align when you show them data that unblocks *their* targets, not when you ask for a favor to hit yours. When leading the Icertis partner channel integration at Whatfix, I needed their field sales executives to actively pitch our solution. Instead of sending generic reminder emails, I built a modular dashboard showing each explicit Account Director how including our software layer expanded their own deal size and directly accelerated their personal quarterly commission targets. I influenced them by aligning with their compensation model.\n\n2. Strategic Friction Reduction: Internal cross-functional teams like Specialists or Solutions Engineers are constantly starved for capacity. Before I make an optimization request, I remove the administrative burden. I never say 'I need a client demo setup.' I say: 'I have already completely mapped the client's current campaign configuration, isolated the conversion tracking bug, and built the core script framework. I need 15 minutes of your technical expertise to review and validate the execution path.'\n\n3. Total Transparency of Alternative Outcomes: When accelerating the Teradyne project, I brought the technical execution leads directly into the core business reality. I didn't frame it as an internal deadline; I framed it as a time-sensitive client transformation threat. Showing the real-world operational impact changes an engineer's or specialist's willingness to re-prioritize their queue.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 14,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "gl",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "G&amp;L Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Tell me about a time you led through ambiguity — a situation with no clear playbook.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `In 2024 at Whatfix, I was tasked with a completely unmapped mandate: identify and spin up an entirely new commercial industry vertical for our outbound pipeline. There was zero dedicated budget, zero existing historical framework, no playbook, and no pre-set target list. Just a completely blank slate and a 90-day execution window.\n\nInstead of taking random shots, I built a strict, structured validation hypothesis. I scraped our historical global win metrics to isolate sectors where software adoption failures carried the absolute highest financial and operational risks. My analysis pointed directly to PLM (Product Lifecycle Management) systems inside heavy manufacturing. A single data-entry error by an unguided user inside a global manufacturing layout can cause supply chain disruptions costing millions downstream. The adoption risk was massive.\n\nI had no personal contacts in the sector, no pre-existing partner blueprints, and no dedicated internal collateral. I systematically executed the playbook from scratch: built target maps, initiated cold outreach sequences, aligned manufacturing consultancy partners, and conducted internal training loops to enable our account executives and technical engineers. Within two quarters, this unmapped experiment generated over 20+ verified pipeline opportunities, causing leadership to formally designate PLM as a high-priority corporate vertical for 2025. When there is no map, I use data patterns to engineer one.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 15,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "gl",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "G&amp;L Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Tell me about a time you had to manage a difficult interpersonal dynamic — not a difficult deal, a difficult person.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `At Whatfix, while managing the Icertis alliance framework, I was paired cross-functionally with a regional sales executive on a series of critical overlapping accounts. We hit immediate strategic friction: I backed a value model leading with long-term digital transformation ROI, while they insisted on a tactical approach focused purely on immediate product feature lists. The friction escalated when we sat down to build a high-stakes joint presentation and discovered we had built two completely conflicting decks.\n\nInstead of escalating the narrative to leadership for a top-down decision, I paused and initiated a direct, focused alignment meeting. I asked for a 2-hour whiteboard session. My opening framework was: 'Let's take both of our internal strategies off the table completely for 10 minutes and write the client's explicit top three stated operational problems on the board.'\n\nThe moment we anchored our perspectives back to the user's explicit problem rather than our internal preferences, the strategic disagreement vanished. We fused our approaches: we utilized their product-feature narrative to map the immediate fix, and wrapped it cleanly inside my strategic ROI layout to justify the budget expansion. The joint pitch landed flawlessly. This taught me that cross-functional friction is almost always an alignment gap regarding client goals, not a personal values conflict. The fix is ruthlessly re-centering on the client's data.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 16,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "gl",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "G&amp;L Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "How do you assert yourself with peers when you feel something is going wrong?",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `I assert myself directly, exceptionally early, and always backed by evidence — never loudly or late. The clearest example was my intervention on our standard partner onboarding configuration.\n\nWhen joining the team, the institutional directive was to execute the existing automated framework without modification. However, I analyzed the data and found the model applied a generic automated video loop to all partners uniformly, while locking crucial system access behind an aggressive 10-account pipeline mandate. In practice, high-value partners were stalling out and going completely dormant because the onboarding friction was structurally too high.\n\nI didn't call out the issue in a crowded team meeting, nor did I send a generic complaint email. I spent two weeks compiling a rigorous case study: I pulled CRM activation data across tiers, proved that high-touch onboarding variations yielded 3x higher activation velocity, and mapped out a lean alternative pilot model.\n\nI scheduled a direct session with the VP of Partnerships, presenting the clean data patterns along with a concrete alternative solution framework. The alternative model was approved as a localized pilot and fully adopted as the organizational strategic onboarding standard within two quarters. True professional assertiveness is not about emotional volume; it is about thorough preparation and presenting data-backed alternatives.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 17,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "gl",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "G&amp;L Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Tell me about a time you built trust with someone who was initially resistant to you.",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `Early in my tenure at HighRadius, I was aligned to manage our alliance with a senior Accenture Partner who was highly skeptical of our platform's enterprise capability. They had previously been burned by a legacy software vendor who overpromised and underdelivered, and they projected that negative experience directly onto every early call we had.\n\nI immediately recognized that trying to push past their skepticism with standard sales pitches or platform feature lists would increase their resistance. I intentionally paused all selling actions and shifted entirely to deep operational listening. I spent four consecutive weeks mapping their specific business layout, deeply studying their regional service constraints, and tracking exactly why legacy setups had failed their clients.\n\nOnce I fully mapped their operational landscape, I returned with a precise, targeted business case. I... I presented three explicit case studies where HighRadius had successfully automated the exact transactional bottlenecks we mapped, verified by third-party data. I shifted the narrative from 'trust my pitch' to 'trust this verified performance data.'\n\nThe defense mechanism transformed from flat resistance to a structured 'prove it inside a single pilot account' approach. We executed the pilot flawlessly, protected their client relationship, and subsequently scaled the alliance across multiple accounts. Trust is constructed by proving you understand their operational reality deeply enough to provide an informed solution.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 18,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "gl",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "G&amp;L Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Describe how you've developed someone junior to you. What did you actually do?",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `At Whatfix, following a major account win, I was given dedicated support from two junior Business Development Representatives (BDRs). The standard corporate behavior is to treat junior reps purely as a volume metric extraction engine — tracking dials and forcing output. I rejected that approach and treated their development as a core leadership accountability metric.\n\nInstead of running generic training sweeps, I ran a root-cause diagnostic on their actual output to discover where their personal execution was bottlenecked:\n- Rep A possessed strong research habits but experienced absolute conversion collapse the moment a prospect voiced a cold objection.\n- Rep B was confident on live calls but spent hours stuck in unoptimized LinkedIn research loops, destroying their daily outreach velocity.\n\nI built two separate, highly tactical development blueprints:\n- For Rep B, I engineered a rigid, 5-minute account parsing sequence: look for the technical system tag, find the leadership change trigger, write the personalized opening line, and move on. This restored their velocity.\n- For Rep A, I initiated live, real-time objection sparring sessions. I roleplayed highly aggressive, skeptical decision-makers, forced them to navigate the friction, and instantly broke down what phrases worked versus what collapsed.\n\nI reviewed their active email threads line-by-line, pointing out the exact sentences that lost the reader's attention. Within 12 months, one of these reps was formally promoted into an Account Executive role within the SMB division. True professional development is when your guidance enables someone to successfully outgrow the framework you built for them.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 19,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "gl",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "G&amp;L Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "How would you handle a situation where your manager and a client have conflicting expectations about something you're accountable for?",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `I avoid taking sides emotionally or making defensive maneuvers. Conflicting expectations typically point to a structural information asymmetry: either my manager is executing against macro portfolio protections that the client cannot see, or the client is facing immediate operational fires that my manager has not yet been briefed on. My accountability is to surface the hidden data to both sides to forge a balanced path forward.\n\nFirst, I align with my manager internally. I lay out the client's explicit operational constraints, define the exact risk to the account's lifetime value, and propose a middle-ground compromise path.\n\nSecond, I consult with the client with complete professional transparency. I clearly define our operational parameters, outline what optimization deliverables I can firmly commit to immediately, and outline the precise timeline for resolving the remaining strategic blockers.\n\nThe absolute guardrails of my execution: I never make a rogue verbal commitment to a client that violates my manager's operational framework — that destroys organizational trust. Simultaneously, I never shield myself behind corporate blame by telling a client 'my manager won't let me do this.' That destroys your standing as a trusted advisor.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 20,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "gl",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "G&amp;L Focus",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "What would you do differently if you were starting in this role again from scratch — what mistakes would you want to avoid?",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `I would strictly implement two core behavioral corrections based on my enterprise-to-SMB growth tracking:\n\n1. Complete Measurement Hardening in Week One: I would refuse to pass strategic campaign recommendations to any account until I personally verified their tracking infrastructure. The most expensive mistake an Account Strategist can make is optimizing accounts based on corrupted data streams. Automated bidding models can only maximize value if the incoming signals are accurate. I would treat tracking verification as a mandatory first step, not an assumption.\n\n2. Execute Dynamic Listening Over Capability Demonstrations: Early in my sales career, my natural instinct when meeting a client was to immediately demonstrate my platform knowledge — talking features, showing maps, and proving competence. If starting over, I would invert that behavior. I would spend the opening consultation asking hyper-targeted business health questions to make the client feel completely understood. An SMB owner who feels you truly grasp their operational margin goals will naturally adopt every platform optimization path you present.`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 21,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>type: "probe",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>label: "Hiring Manager Probes",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>title: "Crucial Follow-up Probes &amp; Core Framework Responses",</p>
+<p class="p1"><span class="Apple-converted-space">                </span>content: `Be fully armed for real-time probing questions during your presentation loops:\n\n• Probe: 'What was your specific individual contribution — not the team's?'\n➔ Response: Focus exclusively on 'I' actions. 'I isolated the data logs from the CRM, I drafted the custom three-slide case business proposal, and I directly executed the tracking remediation.'\n\n• Probe: 'That's an enterprise deal scenario — how does that translate to an SMB owner with a €500 a month budget?'\n➔ Response: 'The underlying business discipline is identical: uncover the owner's primary financial goal, isolate the technical or structural bottleneck, and build a clear business case in their terms. The variation is pace and scale. An SMB owner doesn't have a 6-month timeline. I compress that entire analytical framework into one direct, high-impact phone consultation.'\n\n• Probe: 'What is your explicit methodology for deciding who gets your focus today?'\n➔ Response: 'I execute a strict 21-day interaction exception rule combined with my three-tier portfolio scoring matrix. If a high-growth tier account shows an active CPA deviation or has zero engagement data logged in 21 days, they automatically move to the top of my daily outreach queue.'\n\n• Probe: 'What would you do if a client asks you to explain why their Quality Score dropped?'\n➔ Response: 'I break Quality Score down into its three core components: expected CTR, ad relevance, and landing page experience. I immediately audit the Search Terms Report to check for match-type drift pulling in irrelevant traffic, verify if any recent landing page changes broke mobile formatting, and cross-reference competitor visibility shifts inside Auction Insights.'`</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const searchBar = document.getElementById('search-bar');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const resultsContainer = document.getElementById('results-container');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function performSearch(query) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>resultsContainer.innerHTML = '';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const cleanQuery = query.toLowerCase().trim();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!cleanQuery) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>renderCards(dataset);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const searchWords = cleanQuery.split(/\s+/);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const scoredData = dataset.map(item =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>let score = 0;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const searchBubble = (item.title + " " + item.content + " " + item.label).toLowerCase();</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>searchWords.forEach(word =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (word &amp;&amp; searchBubble.includes(word)) {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>score += 1;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>if (item.title.toLowerCase().includes(word)) score += 2;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>if (item.label.toLowerCase().includes(word)) score += 1;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>return { ...item, score };</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}).filter(item =&gt; item.score &gt; 0);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>scoredData.sort((a, b) =&gt; b.score - a.score);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (scoredData.length === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>resultsContainer.innerHTML = '&lt;div class="no-results"&gt;No strict keyword matches found. Try typing broad terms like "portfolio", "ambiguity", "rapport", or "fixes".&lt;/div&gt;';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderCards(scoredData, searchWords);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function renderCards(data, highlightWords = []) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>data.forEach(item =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const card = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>card.className = 'card';</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>let displayTitle = item.title;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>let displayContent = item.content;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (highlightWords.length &gt; 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>highlightWords.forEach(word =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>if (word.length &gt; 2) {</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>const regex = new RegExp(`(${escapeRegExp(word)})`, 'gi');</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>displayTitle = displayTitle.replace(regex, '&lt;span class="highlight-match"&gt;$1&lt;/span&gt;');</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>displayContent = displayContent.replace(regex, '&lt;span class="highlight-match"&gt;$1&lt;/span&gt;');</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>card.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="card-type type-${item.type}"&gt;${item.label}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="card-title"&gt;${displayTitle}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="card-content"&gt;${displayContent}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>resultsContainer.appendChild(card);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function escapeRegExp(string) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return string.replace(/[.*+?^${}()|[\]\\]/g, '\\$&amp;');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function setSearch(tagValue) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>searchBar.value = tagValue;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>performSearch(tagValue);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>searchBar.focus();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>searchBar.addEventListener('input', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>performSearch(e.target.value);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>renderCards(dataset);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
